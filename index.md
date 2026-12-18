@@ -16,10 +16,8 @@ author_profile: true
 
 #### Hi, I'm Yoshi. Welcome to my research page!
 
-I'm currently a PhD student at Monash University, researching stellar astrophysics.
+I'm a (recently submitted!) PhD student in stellar astrophysics at Monash University in Melbourne, Australia.
 
-My current interests are in old, red giant stars known as asymptotic giant branch (AGB) stars. You can find more specific research interests of mine in [research](/research/).
-
-I was previously part of the ARC Centre of Excellence [ASTRO 3D](https://astro3d.org.au/), and I'm currently an Australian Junior Associate in the LSST Discovery Alliance as part of [Rubin Observatory's Legacy Survey of Space and Time (LSST)](https://rubinobservatory.org/).
+My research interests lie at the intersection between the observations and theoretical modelling of old, red giant stars known as asymptotic giant branch (AGB) stars. You can find some more specific research interests of mine in [research](/research/).
 
 On this website, you'll find my [publications](/publications/) and [talks](/talks/), as well as more details and handy links related to my research in [resources](/resources/).

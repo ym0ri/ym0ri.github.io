@@ -5,7 +5,11 @@ title: Presentations & conferences
 
 Conferences I've been a part of and some of my talks.
 
-## Talks and poster presentations
+<!-- ## Talks, poster presentations and conferences -->
+
+**2026**
+- 2026 Gaia Relay: Melbourne Leg, December 2026<br>(Monash University, Australia)
+- Stars & Planets in Hobart, November 2026<br>(Hobart, Australia)
 
 **2025**
 

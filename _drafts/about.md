@@ -32,4 +32,3 @@ On this website, you'll find my [publications](/publications/) and [talks](/talk
 <!-- I also like to play music, and dabble in various instruments!
  
 You may also see me playing Japanese drums (taiko) at your local Japanese festival or event.  -->
-
