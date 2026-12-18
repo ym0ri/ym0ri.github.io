@@ -10,5 +10,7 @@ main:
     url: /talks/
   - title: "resources"
     url: /resources/
+  - title: "cv"
+    url: /files/Yoshiya_Mori_Academic_CV.pdf
   # - title: "Posts"
   #   url: /posts/
