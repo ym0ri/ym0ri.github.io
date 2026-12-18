@@ -12,22 +12,20 @@ My publications, and others I have contributed to.
 <details>
 <summary>Click for more about this paper...</summary>
 
-**Can we constrain the evolutionary state of AGB stars using their current variability and detached dust shells?** 
-
-This paper begins with a case study on the AGB carbon star, W Orionis. W Ori has a number of interesting characteristics: it is a semiregular variable with a long secondary period (LSP) and it has a large detached dust shell around it that is interpreted as being caused by a past thermal pulse. I get into the nitty gritty: can we estimate an independent distance to W Ori from its variability, and can we constrain its evolutionary state by comparing its many observed features to stellar evolution models? Could it have a companion that is currently causing its LSP, that would have survived thermal pulses? I also include and discuss some new measurements for the variability of other AGB stars with detached dust shells.
+**Can we constrain the evolutionary state of AGB stars using their current variability and detached dust shells?** This paper begins with a case study on the AGB carbon star, W Orionis. W Ori has a number of interesting characteristics: it is a semiregular variable with a long secondary period (LSP) and it has a large detached dust shell around it that is interpreted as being caused by a past thermal pulse. I get into the nitty gritty: can we estimate an independent distance to W Ori from its variability, and can we constrain its evolutionary state by comparing its many observed features to stellar evolution models? Could it have a companion that is currently causing its LSP, that would have survived thermal pulses? I also include and discuss some new measurements for the variability of other AGB stars with detached dust shells.
 
 </details>
+<br>
 
 [**Constraining intrinsic S-type AGB masses and third dredge-up using pulsation**](https://scixplorer.org/abs/2025PASA...42..161M/abstract)<br>**Mori, Y. L.**, Karakas, A. I., Campbell, S. W. (2025). <br>(arXiv:[2508.09482](https://arxiv.org/abs/2508.09482v2), published in in [*PASA*](https://doi.org/10.1017/pasa.2025.10116))
 
 <details>
 <summary> Click for more about this paper...</summary>
 
-**What is the minimum initial mass an AGB star requires to show any sign of intrinsic enrichment?** 
-
-In this study I set out to estimate stellar masses for a large sample of AGB stars with spectral type S. These stars only show mild signs of being enriched by an internal mixing process called the third dredge-up, the minimum mass of which is a major uncertainty in AGB models. I conducted detailed analysis of the light curves for these stars, and used their pulsation characteristics to infer stellar masses by comparing to existing models of stellar evolution and pulsation. I find that the minimum mass required for third dredge-up is much lower than what models predict, in independent agreement with other studies. I also dive into some of the uncertainties both on the theoretical and modelling side of this approach; how reliable are these masses, and if they are, how low (in mass) do the models need to go...?
+**What is the minimum initial mass an AGB star requires to show any sign of intrinsic enrichment?** In this study I set out to estimate stellar masses for a large sample of AGB stars with spectral type S. These stars only show mild signs of being enriched by an internal mixing process called the third dredge-up, the minimum mass of which is a major uncertainty in AGB models. I conducted detailed analysis of the light curves for these stars, and used their pulsation characteristics to infer stellar masses by comparing to existing models of stellar evolution and pulsation. I find that the minimum mass required for third dredge-up is much lower than what models predict, in independent agreement with other studies. I also dive into some of the uncertainties both on the theoretical and modelling side of this approach; how reliable are these masses, and if they are, how low (in mass) do the models need to go...?
 
 </details>
+<br>
 
 ---
 
