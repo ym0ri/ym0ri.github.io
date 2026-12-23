@@ -43,7 +43,7 @@ Other cool web tools for stars.
 
 #### Miscellaneous
 
-- [Colourful Nuclide Chart (*by Dr. Ed Simpson*)](https://people.physics.anu.edu.au/~ecs103/chart/)
+- [Colourful Nuclide Chart (*by Ed Simpson*)](https://people.physics.anu.edu.au/~ecs103/chart/)
 - [John Lattanzio's Stellar Evolution Website](https://users.monash.edu.au/~johnl/StellarEvolnV1/)
 - [nested](https://orteil.dashnet.org/nested)
 
