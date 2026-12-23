@@ -19,8 +19,6 @@ Some light curve databases for variable stars.
 
 - [AAVSO Light curve generator](https://www.aavso.org/LCGv2/)
 - [ASAS](https://www.astrouw.edu.pl/asas/?page=aasc)
-<!-- - [ASAS-SN Sky Patrol V1.0 (V-band)](https://asas-sn.osu.edu/)
-- [ASAS-SN Sky Patrol V2.0 (V- & g-band)](http://asas-sn.ifa.hawaii.edu/skypatrol/) -->
 - [ASAS-SN Sky Patrol V3.0 (V- & g-band + Gaia DR4)](https://asassn-v3.ifa.hawaii.edu/)
 - [Fink Science Portal (ZTF & LSST)](https://fink-portal.org/)
 - [Kamogata/Kiso/Kyoto Wise-field Survey (KWS)](http://kws.cetus-net.org/~maehara/VSdata.py)
