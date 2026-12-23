@@ -32,7 +32,7 @@ Here are some more specific research categories, in no particular order...
 
 *I also want to work on...*
 - Emulation of stellar evolution model grids with statistical techniques
-- Stellar pulsation modelling (hydrodynamics!)
+- Stellar pulsation modelling
 
 #### Astrophysical time-series and statistics
 
@@ -42,4 +42,4 @@ Here are some more specific research categories, in no particular order...
     - Survey data I've used in my research: ASAS-SN, ASAS, OGLE, KWS, AAVSO, WISE/NEOWISE
     - Survey data I've tinkered with: TESS 
     - Surveys/missions I'm excited about: Rubin-LSST, Roman, Plato
-- Archival datasets (we already have a lot of data that might hold new opportunities!)
+- Archival datasets - there are still discoveries to be made from the vast archives of data we already have!
